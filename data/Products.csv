@@ -1,0 +1,13 @@
+product,category,price_tier,list_price
+CRM Pro,CRM,Mid,45000
+CRM Starter,CRM,Low,18000
+Analytics Suite,Analytics,High,120000
+HR Module,HR,Mid,35000
+Finance Pro,Finance,High,95000
+Payroll Lite,Finance,Low,22000
+ERP Core,ERP,High,180000
+ERP Plus,ERP,High,250000
+Support Desk,Support,Low,12000
+Marketing Hub,Marketing,Mid,55000
+BI Dashboard, BI,High,88000
+Cloud Backup,Cloud,Mid,30000
